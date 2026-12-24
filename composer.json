@@ -11,7 +11,7 @@
         }
     ],
     "require": {
-        "php": "^8.3",
+        "php": "^8.4",
         "juaniquillo/base-backend-component": "^0.1.0",
         "symfony/process": "^7.0|^8.0"
     },

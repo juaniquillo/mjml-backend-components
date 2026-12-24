@@ -4,7 +4,7 @@ Build responsive HTML emails from PHP. Compose MJML layouts in backend code, com
 
 ## Requirements
 
-- PHP ^8.3
+- PHP ^8.4
 - Node.js plus the MJML CLI (`npm install -g mjml`) for the default `node` driver
 - `ext-v8js` only if you opt into the `v8js` driver (suggested, not required)
 
